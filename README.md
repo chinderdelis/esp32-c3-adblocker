@@ -34,6 +34,18 @@ From the original project it keeps the web dashboard (per-client counters, clien
 blocked domains, pause/resume, upstream DNS choice, WiFi power settings), TCP and UDP DNS,
 IPv6 (AAAA) blocking and the optional DHCP server.
 
+## Screenshots
+
+Sample data.
+
+| Web flasher | WiFi setup portal |
+|---|---|
+| <img src="images/web-flasher.png" alt="Web flasher page" width="420"> | <img src="images/setup-portal.png" alt="WiFi setup portal with the list of networks" width="300"> |
+
+**Dashboard**
+
+<img src="images/dashboard.png" alt="Web dashboard with counters, clients and custom domains" width="100%">
+
 ## Hardware
 
 - **ESP32-C3 SuperMini** with 4 MB flash.
