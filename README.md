@@ -192,6 +192,8 @@ tools/test_list_core.sh <list files...>     # firmware parser against the Python
   [Arduino-ESP32](https://github.com/espressif/arduino-esp32) and
   [PlatformIO](https://platformio.org/).
 
+This fork is maintained by [Antonino Albanese (chinderdelis)](https://github.com/chinderdelis).
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
